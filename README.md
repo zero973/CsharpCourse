@@ -22,13 +22,13 @@
 
 #### WPF
 
-13. [WPF](https://github.com/zero973/CsharpCourse/13%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5)
-14. [SOLID](https://github.com/zero973/CsharpCourse/14%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5)
-15. [Основы реляционных баз данных](https://github.com/zero973/CsharpCourse/15%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5)
-16. [Подключение Postgres к C#](https://github.com/zero973/CsharpCourse/16%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5)
-17. [MVVM](https://github.com/zero973/CsharpCourse/17%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5)
-18. [DI-контейнеры](https://github.com/zero973/CsharpCourse/18%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5)
-19. [Автотесты](https://github.com/zero973/CsharpCourse/19%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5)
+13. [WPF](https://github.com/zero973/CsharpCourse/tree/main/13%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5)
+14. [SOLID](https://github.com/zero973/CsharpCourse/tree/main/14%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5)
+15. [Основы реляционных баз данных](https://github.com/zero973/CsharpCourse/tree/main/15%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5)
+16. [Подключение Postgres к C#](https://github.com/zero973/CsharpCourse/tree/main/16%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5)
+17. [MVVM](https://github.com/zero973/CsharpCourse/tree/main/17%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5)
+18. [DI-контейнеры](https://github.com/zero973/CsharpCourse/tree/main/18%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5)
+19. [Автотесты](https://github.com/zero973/CsharpCourse/tree/main/19%20%D0%B7%D0%B0%D0%BD%D1%8F%D1%82%D0%B8%D0%B5)
 
 
 
